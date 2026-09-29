@@ -5,4 +5,4 @@ Input: A colonoscopy image containing a polyp.
 Output: A pixel-level segmentation mask showing which pixels in the image correspond to the polyp.
 
 
-Task Statement: Given a colonoscopy image containing a colorectal polyp, predict a pixel-level segmentation mask delineating the polyp to aid in the detection and automation of polyp localization and delineation during colonoscopic examination.
+Task Statement: Predict a pixel-level segmentation mask delineating colorectal polyps from colonoscopy images to aid in the detection and automation of polyp localization during colonoscopic examination.
