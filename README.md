@@ -1,5 +1,9 @@
 # EXSU500-Polyp-Finders
-AI-based segmentation of colorectal polyps in colonoscopy images using Kvasir-SEG
+AI-based segmentation of colorectal polyps in colonoscopy images
+Team 20: Samantha Ayoub, Anastasia Kantartzis, Khaled Alhammadi, Aral Mansouri
+
+Dataset: Kvasir-SEG (Open Dataset)
+Link: datasets.simula.no/kvasir-seg
 
 Problem Class: Image Segmentation
 
