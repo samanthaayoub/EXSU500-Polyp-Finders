@@ -1,0 +1,14 @@
+{
+  "notebook_filename": "EXSU500_Kvasir_Project.ipynb",
+  "notebook_sha256": "69eeac48e05a1eea0f7bc5519d89e3e066f838832cf6de9736381ca07e06b473",
+  "notebook_unchanged": true,
+  "source_cells_zero_indexed": {
+    "dataset": 27,
+    "full_config": 29,
+    "training_and_checkpoint_schema": 30,
+    "frozen_protocol": 40,
+    "gradcam_load": 56,
+    "gradcam": 57
+  },
+  "preprocessing_comparison": "Exact array equality against actual notebook PolypDataset on a varied non-square PNG fixture; tensor wrapper stub used, no trained inference performed."
+}

@@ -1,0 +1,34 @@
+{
+  "device": "cpu",
+  "seed": 44,
+  "weights_sha256": "673d27cc4398340d6a9e8344e1adc53faceda1e6b3d45809459b1bb4dfbd1093",
+  "tolerances": {
+    "max_probability_difference": 0.0001,
+    "min_mask_agreement": 0.9999,
+    "max_gradcam_prediction_difference": 1e-06
+  },
+  "checks": [
+    {
+      "image_id": "cju0roawvklrq0799vmjorwfv",
+      "max_probability_difference": 0.0,
+      "mask_agreement": 1.0,
+      "gradcam_prediction_difference": 0.0,
+      "passed": true
+    },
+    {
+      "image_id": "cju0s2a9ekvms080138tjjpxr",
+      "max_probability_difference": 0.0,
+      "mask_agreement": 1.0,
+      "gradcam_prediction_difference": 0.0,
+      "passed": true
+    },
+    {
+      "image_id": "cju0tl3uz8blh0993wxvn7ly3",
+      "max_probability_difference": 0.0,
+      "mask_agreement": 1.0,
+      "gradcam_prediction_difference": 0.0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}
