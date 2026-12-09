@@ -48,3 +48,15 @@ performance, hosting resource usage and deployment were **not verified here**.
    and required retention period. No public deployment has been performed by preparing these files.
 
 This document intentionally distinguishes implemented features from demonstrated runtime behaviour.
+
+## Interactive interface update — December 9, 2026
+
+Added a scrolling welcome page, image preview, view tabs, overlay opacity and boundary
+controls, on-demand Grad-CAM, and explanation downloads. Inference and preprocessing
+modules, weights, and the fixed prediction threshold are unchanged.
+
+All 13 existing tests passed. A mocked interface-flow check verified initial state, analysis,
+opacity changes without rerunning inference or changing masks, on-demand explanation,
+explanation reuse, clearing stale results on new uploads, and clearing the session.
+These checks do not validate actual Streamlit browser rendering or trained inference.
+Live Colab and public hosting verification remain outstanding.
