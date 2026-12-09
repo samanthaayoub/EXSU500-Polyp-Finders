@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "architecture": "Unet",
+  "encoder": "resnet18",
+  "image_size": 352,
+  "threshold": 0.5,
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "seed": 44,
+  "epoch": 27,
+  "validation_dice": 0.9024300563335419,
+  "selection": "Highest saved validation Dice across five seeds; smallest seed breaks ties. No test scores used.",
+  "all_validation_candidates": [
+    {
+      "seed": 11,
+      "validation_dice": 0.8944908431172371,
+      "epoch": 15
+    },
+    {
+      "seed": 22,
+      "validation_dice": 0.886804566582044,
+      "epoch": 22
+    },
+    {
+      "seed": 33,
+      "validation_dice": 0.8977640505631764,
+      "epoch": 21
+    },
+    {
+      "seed": 44,
+      "validation_dice": 0.9024300563335419,
+      "epoch": 27
+    },
+    {
+      "seed": 55,
+      "validation_dice": 0.8971883171928736,
+      "epoch": 24
+    }
+  ],
+  "source_checkpoint_sha256": "182af85d12bdbf1157ab27249a093378095c5a80002aa73c9b4d8a3ca6605aa3",
+  "frozen_protocol_sha256": "76923b16a4998de998e84316f2859886ae77020938e00eaae6636bdff7dabb13",
+  "weights_sha256": "673d27cc4398340d6a9e8344e1adc53faceda1e6b3d45809459b1bb4dfbd1093",
+  "smp_version": "0.5.0",
+  "torch_export_version": "2.14.1+cpu"
+}
