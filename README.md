@@ -4,6 +4,10 @@ AI-based segmentation of colorectal polyps in colonoscopy images
 **Team 20:** Samantha Ayoub, Anastasia Kantartzis, Khaled Alhammadi, Aral Mansouri
 EXSU 500: Fundamentals of AI in Medicine, McGill University, Fall 2026
 
+**Live demo:** https://exsu500-polyp-finders.streamlit.app
+
+> Course prototype for research and educational purposes only. Not a medical device. Not for clinical use.
+
 > ⚠️ Course prototype for research and educational purposes only. Not a medical device. Not for clinical use.
 
 ## Problem
