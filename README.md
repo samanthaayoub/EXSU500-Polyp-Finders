@@ -57,7 +57,8 @@ Seed mean ± SD across 5 seeds. Dice 95% CI from group bootstrap.
 - U-Net Dice by polyp size: small 0.80, medium 0.87, large 0.83. Only 4 test images had large polyps.
 
 ## Model weights
-Trained checkpoints (5 U-Net seeds and 5 random-forest seeds) are kept on Google Drive, not in this repository: [add share link]
+Trained checkpoints (5 U-Net seeds and 5 random-forest seeds) are kept on Google Drive, not in this repository: [Download model checkpoints](https://drive.google.com/drive/folders/1RGi9MNPRUvTM-ELFBaTvPY80GQC6Go3z)
+
 
 ## Other documents
 - [Model card](MODEL_CARD.md)
