@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+*.pt
+*.joblib
+*.npz
+*.zip
+**/private_verification/
+data/
+.DS_Store
